@@ -1,0 +1,22 @@
+{
+    "pawpatrol": {
+        "username": "pawpatrol",
+        "password_hash": "37c28fab518a93924ffb8ad4900afe55c624c1faf2f23db32c515c03251bf309",
+        "salt": "5373afadc25fa214e661c389c668b7f3"
+    },
+    "diddlydoo": {
+        "username": "diddlydoo",
+        "password_hash": "d2c92a6d1e363e039705331c0dd1f1fc3472b5f366b15c137775ae9ddf8996a9",
+        "salt": "114baae753bf5b919a1d957355b93afc"
+    },
+    "obed123": {
+        "username": "obed123",
+        "password_hash": "dbe3dfaa5bf76090cc517293310172e7aba2a2a3cf97a7ca4e5b5e35f2794849",
+        "salt": "2c59e464c6d495b381511db0ee3892e5"
+    },
+    "bob123": {
+        "username": "bob123",
+        "password_hash": "863f434bfd1387f403223ded3561fafaa2fbee13e6dfc817ae1b7e97ba2d9a51",
+        "salt": "5761f7a3d699b83f11bb73952b3ee0d4"
+    }
+}

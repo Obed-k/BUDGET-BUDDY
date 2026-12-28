@@ -1,0 +1,14 @@
+[
+    {
+        "amount": 50.0,
+        "category": "Food",
+        "date": "2026-12-07",
+        "note": "I spent 50 on dinner"
+    },
+    {
+        "amount": 50.0,
+        "category": "Fun",
+        "date": "2026-12-07",
+        "note": "Went out shopping"
+    }
+]

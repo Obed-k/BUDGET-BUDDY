@@ -1,0 +1,7 @@
+{
+    "limits": {
+        "Food": 350.0,
+        "Fun": 100.0
+    },
+    "warning_percent": 80
+}
